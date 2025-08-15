@@ -1,0 +1,62 @@
+{
+  "name": "Estienne Bakery",
+  "tagline": "Artisan Pastries & Luxury Confections",
+  "description": "Since 1987, Estienne Bakery has been crafting the finest artisan pastries and breads using traditional French techniques and the highest quality ingredients. Our master bakers create each item with passion and precision, bringing you an authentic taste of Parisian excellence.",
+  "story": "Founded by master baker François Estienne, our bakery began as a small neighborhood shop with a big dream: to bring authentic French pastry traditions to our community. Over three decades later, we continue to honor those same principles of quality, craftsmanship, and attention to detail that François instilled from day one.",
+  "contact": {
+    "phone": "+1 (555) 123-4567",
+    "whatsapp": "15551234567",
+    "email": "hello@estiennebakery.com",
+    "address": "123 Artisan Lane, Culinary District, New York, NY 10001"
+  },
+  "hours": {
+    "monday": "7:00 AM - 7:00 PM",
+    "tuesday": "7:00 AM - 7:00 PM",
+    "wednesday": "7:00 AM - 7:00 PM",
+    "thursday": "7:00 AM - 7:00 PM",
+    "friday": "7:00 AM - 8:00 PM",
+    "saturday": "7:00 AM - 8:00 PM",
+    "sunday": "8:00 AM - 6:00 PM"
+  },
+  "social": {
+    "instagram": "https://instagram.com/estiennebakery",
+    "facebook": "https://facebook.com/estiennebakery",
+    "twitter": "https://twitter.com/estiennebakery"
+  },
+  "heroImages": [
+    {
+      "url": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+      "title": "Artisan Crafted Daily",
+      "subtitle": "Experience the finest pastries made with traditional French techniques"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+      "title": "Fresh from Our Ovens",
+      "subtitle": "Warm, buttery croissants and pastries baked throughout the day"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+      "title": "Luxury Confections",
+      "subtitle": "Exquisite cakes and desserts for life's special moments"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+      "title": "Traditional Breads",
+      "subtitle": "Artisan sourdough and specialty breads made the old-fashioned way"
+    }
+  ],
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1621303837174-89787a7d4729?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1551024601-bec78aea704b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1569864358642-9d1684040f43?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+    "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+  ]
+}

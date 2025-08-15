@@ -1,0 +1,106 @@
+{
+  "featured": [
+    {
+      "id": 1,
+      "name": "Classic Croissant",
+      "price": "$4.50",
+      "description": "Buttery, flaky French croissant baked fresh daily",
+      "image": "https://images.unsplash.com/photo-1621303837174-89787a7d4729?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Pastries"
+    },
+    {
+      "id": 2,
+      "name": "Chocolate Éclair",
+      "price": "$6.25",
+      "description": "Delicate choux pastry filled with vanilla custard and topped with chocolate",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Pastries"
+    },
+    {
+      "id": 3,
+      "name": "Opera Cake",
+      "price": "$8.75",
+      "description": "Layers of almond sponge, ganache, and gold leaf finish",
+      "image": "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Cakes"
+    }
+  ],
+  "pastries": [
+    {
+      "id": 4,
+      "name": "Pain au Chocolat",
+      "price": "$5.25",
+      "description": "Traditional French pastry with dark chocolate center",
+      "image": "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Pastries"
+    },
+    {
+      "id": 5,
+      "name": "Fruit Tart",
+      "price": "$7.50",
+      "description": "Vanilla custard tart topped with seasonal fresh fruits",
+      "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Tarts"
+    },
+    {
+      "id": 6,
+      "name": "Macarons (Box of 6)",
+      "price": "$18.00",
+      "description": "Assorted French macarons in seasonal flavors",
+      "image": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Confections"
+    },
+    {
+      "id": 7,
+      "name": "Cinnamon Danish",
+      "price": "$4.75",
+      "description": "Spiral pastry with cinnamon filling and vanilla glaze",
+      "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Pastries"
+    },
+    {
+      "id": 8,
+      "name": "Lemon Tart",
+      "price": "$6.95",
+      "description": "Tangy lemon curd in buttery pastry shell with meringue",
+      "image": "https://images.unsplash.com/photo-1506459225024-1428097a7e18?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Tarts"
+    }
+  ],
+  "breads": [
+    {
+      "id": 9,
+      "name": "Artisan Sourdough",
+      "price": "$7.00",
+      "description": "Traditional sourdough with crispy crust and tangy flavor",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Breads"
+    },
+    {
+      "id": 10,
+      "name": "Brioche Loaf",
+      "price": "$8.50",
+      "description": "Rich, buttery French bread perfect for breakfast",
+      "image": "https://images.unsplash.com/photo-1586444248902-2f64eddc13df?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Breads"
+    }
+  ],
+  "cakes": [
+    {
+      "id": 11,
+      "name": "Vanilla Bean Cheesecake",
+      "price": "$12.50",
+      "description": "New York style cheesecake with vanilla bean and berry compote",
+      "image": "https://images.unsplash.com/photo-1595257841889-eca2678454e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Cakes"
+    },
+    {
+      "id": 12,
+      "name": "Chocolate Ganache Cake",
+      "price": "$14.25",
+      "description": "Decadent chocolate layer cake with rich ganache frosting",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+      "category": "Cakes"
+    }
+  ]
+}
